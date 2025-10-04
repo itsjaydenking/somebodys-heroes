@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Somebody's Heroes Network - Epic storytelling through actual play podcasts. Join our heroes on their journey!"
+    />
+    <title>Somebody's Heroes Network</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+      <div class="container">
+        <div class="nav-wrapper">
+          <div class="nav-brand">
+            <h1 class="brand-title">Somebody's Heroes</h1>
+          </div>
+          <button
+            class="mobile-menu-toggle"
+            id="mobileMenuToggle"
+            aria-label="Toggle navigation menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <ul class="nav-menu" id="navMenu">
+            <li><a href="#hero" class="nav-link">Home</a></li>
+            <li><a href="#shows" class="nav-link">Shows</a></li>
+            <li><a href="#episodes" class="nav-link">Episodes</a></li>
+            <li><a href="#lore" class="nav-link">Lore Hub</a></li>
+            <li><a href="#creators" class="nav-link">Creators</a></li>
+            <li><a href="#support" class="nav-link">Support</a></li>
+            <li>
+              <button
+                class="theme-toggle"
+                id="themeToggle"
+                aria-label="Toggle dark mode"
+              >
+                <span class="theme-toggle-icon">🌙</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h2 class="hero-tagline">Here, everyone is <br />Somebody’s Hero</h2>
+          <p class="hero-subtitle">
+            Epic tales of adventure, friendship, and heroism brought to life
+            through actual play podcasts
+          </p>
+          <div class="hero-ctas">
+            <a href="#episodes" class="btn btn-primary">Listen Now</a>
+            <a href="#support" class="btn btn-secondary">Join the Adventure</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shows Section -->
+    <section class="shows" id="shows">
+      <div class="container">
+        <h2 class="section-title">Our Shows</h2>
+        <div class="shows-grid">
+          <!-- Example Show Cards -->
+          <div class="show-card">
+            <div class="show-card-header">
+              <h3 class="show-title">Fall of Taoliva</h3>
+            </div>
+            <div class="show-card-body">
+              <p class="show-description">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua.
+              </p>
+
+              <div class="show-meta">
+                <span class="show-tag">D&D 5e</span>
+                <span class="show-tag">Fantasy</span>
+              </div>
+            </div>
+            <div class="show-card-footer">
+              <a href="#episodes" class="btn btn-small">Listen (Spotify)</a>
+              <a href="#episodes" class="btn btn-small">Watch (YouTube)</a>
+            </div>
+          </div>
+
+          <div class="show-card">
+            <div class="show-card-header">
+              <h3 class="show-title">Fall of Taoliva</h3>
+            </div>
+            <div class="show-card-body">
+              <p class="show-description">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua.
+              </p>
+              <div class="show-meta">
+                <span class="show-tag">D&D 5e</span>
+                <span class="show-tag">Fantasy</span>
+              </div>
+            </div>
+            <div class="show-card-footer">
+              <a href="#episodes" class="btn btn-small">Listen (Spotify)</a>
+              <a href="#episodes" class="btn btn-small">Watch (YouTube)</a>
+            </div>
+          </div>
+
+          <div class="show-card">
+            <div class="show-card-header">
+              <h3 class="show-title">Fall of Taoliva</h3>
+            </div>
+            <div class="show-card-body">
+              <p class="show-description">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua.
+              </p>
+              <div class="show-meta">
+                <span class="show-tag">D&D 5e</span>
+                <span class="show-tag">Fantasy</span>
+              </div>
+            </div>
+            <div class="show-card-footer">
+              <a href="#episodes" class="btn btn-small">Listen (Spotify)</a>
+              <a href="#episodes" class="btn btn-small">Watch (YouTube)</a>
+            </div>
+          </div>
+
+          <div class="show-card">
+            <div class="show-card-header">
+              <h3 class="show-title">Fall of Taoliva</h3>
+            </div>
+            <div class="show-card-body">
+              <p class="show-description">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua.
+              </p>
+              <div class="show-meta">
+                <span class="show-tag">D&D 5e</span>
+                <span class="show-tag">Fantasy</span>
+              </div>
+            </div>
+            <div class="show-card-footer">
+              <a href="#episodes" class="btn btn-small">Listen (Spotify)</a>
+              <a href="#episodes" class="btn btn-small">Watch (YouTube)</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Episodes Section -->
+    <section class="episodes" id="episodes">
+      <div class="container">
+        <h2 class="section-title">Latest Episodes</h2>
+        <div class="episode-filters">
+          <button class="filter-btn active" data-filter="all">All Shows</button>
+          <button class="filter-btn" data-filter="fall-of-taoliva">
+            Fall of Taoliva
+          </button>
+          <button class="filter-btn" data-filter="second">
+            Second Category
+          </button>
+          <button class="filter-btn" data-filter="third">Third Category</button>
+        </div>
+        <div class="episodes-list">
+          <div class="episode-card" data-show="fall-of-taoliva">
+            <div class="episode-header">
+              <h3 class="episode-title">
+                Episode 1: State of Affairs (Part 1)
+              </h3>
+              <span class="episode-show">Fall of Taoliva</span>
+            </div>
+            <div class="episode-player">
+              <iframe
+                style="border-radius: 12px"
+                src="https://open.spotify.com/embed/episode/3VGXxz6qODPdOYfQtEJJR6?utm_source=generator&theme=0"
+                width="100%"
+                height="152"
+                frameborder="0"
+                allowfullscreen=""
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy"
+              ></iframe>
+            </div>
+            <p class="episode-description">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+            </p>
+          </div>
+
+          <div class="episode-card" data-show="second">
+            <div class="episode-header">
+              <h3 class="episode-title">Episode #: Lorem Ipsum</h3>
+              <span class="episode-show">Second Category</span>
+            </div>
+            <div class="episode-player">
+              <iframe
+                style="border-radius: 12px"
+                src="https://open.spotify.com/embed/episode/3VGXxz6qODPdOYfQtEJJR6?utm_source=generator&theme=0"
+                width="100%"
+                height="152"
+                frameborder="0"
+                allowfullscreen=""
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy"
+              ></iframe>
+            </div>
+            <p class="episode-description">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+          </div>
+
+          <div class="episode-card" data-show="third">
+            <div class="episode-header">
+              <h3 class="episode-title">Episode #: Lorem Ipsum</h3>
+              <span class="episode-show">Third Category</span>
+            </div>
+            <div class="episode-player">
+              <iframe
+                style="border-radius: 12px"
+                src="https://open.spotify.com/embed/episode/3VGXxz6qODPdOYfQtEJJR6?utm_source=generator&theme=0"
+                width="100%"
+                height="152"
+                frameborder="0"
+                allowfullscreen=""
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy"
+              ></iframe>
+            </div>
+            <p class="episode-description">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lore Hub Section -->
+    <section class="lore" id="lore">
+      <div class="container">
+        <h2 class="section-title">Lore Hub</h2>
+        <div class="lore-content">
+          <div class="lore-timeline">
+            <h3 class="lore-subtitle">Story Timeline</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                  <h4 class="timeline-title">The Beginning</h4>
+                  <p class="timeline-date">Season 1, Episode 1</p>
+                  <p class="timeline-description">
+                    Our heroes meet for the first time in a tavern, unaware of
+                    the epic journey ahead.
+                  </p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                  <h4 class="timeline-title">Things Happen</h4>
+                  <p class="timeline-date">Season 1, Episode #</p>
+                  <p class="timeline-description">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed
+                    do eiusmod tempor incididunt ut labore et dolore magna
+                    aliqua.
+                  </p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                  <h4 class="timeline-title">More Things Happen</h4>
+                  <p class="timeline-date">Season 1, Episode #</p>
+                  <p class="timeline-description">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed
+                    do eiusmod tempor incididunt ut labore et dolore magna
+                    aliqua.
+                  </p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                  <h4 class="timeline-title">Things Get Better</h4>
+                  <p class="timeline-date">Upcoming Season</p>
+                  <p class="timeline-description">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed
+                    do eiusmod tempor incididunt ut labore et dolore magna
+                    aliqua.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lore-characters">
+            <h3 class="lore-subtitle">Character Bios</h3>
+            <div class="characters-grid">
+              <div class="character-card">
+                <div class="character-avatar">⚔️</div>
+                <h4 class="character-name">Paladin Human</h4>
+                <p class="character-class">Human Paladin</p>
+                <p class="character-bio">
+                  A Human Paladin doing things Paladins like as a Human.
+                </p>
+              </div>
+              <div class="character-card">
+                <div class="character-avatar">🔮</div>
+                <h4 class="character-name">Wizard Elf</h4>
+                <p class="character-class">Elf Wizard</p>
+                <p class="character-bio">
+                  A Elf Wizard doing things Wizards like as an Elf.
+                </p>
+              </div>
+              <div class="character-card">
+                <div class="character-avatar">🗡️</div>
+                <h4 class="character-name">Rogue Halfling</h4>
+                <p class="character-class">Halfling Rogue</p>
+                <p class="character-bio">
+                  A Halfling Rogue doing things Rogues like as a Halfling.
+                </p>
+              </div>
+              <div class="character-card">
+                <div class="character-avatar">🌿</div>
+                <h4 class="character-name">Cleric Dwarf</h4>
+                <p class="character-class">Dwarf Cleric</p>
+                <p class="character-bio">
+                  A Dwarf Cleric doing things Clerics like as a Dwarf.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Creators Section -->
+    <section class="creators" id="creators">
+      <div class="container">
+        <h2 class="section-title">Meet the Creators</h2>
+        <div class="creators-grid">
+          <div class="creator-card">
+            <div class="creator-avatar">🎭</div>
+            <h3 class="creator-name">Erik Hart</h3>
+            <p class="creator-role">Game Master & Producer</p>
+            <p class="creator-bio">The Man</p>
+            <div class="creator-socials">
+              <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+              <a href="#" class="social-link" aria-label="Instagram">📷</a>
+            </div>
+          </div>
+          <div class="creator-card">
+            <div class="creator-avatar">🎪</div>
+            <h3 class="creator-name">Jayden King</h3>
+            <p class="creator-role">Player & Software Engineer</p>
+            <p class="creator-bio">The Myth</p>
+            <div class="creator-socials">
+              <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+              <a href="#" class="social-link" aria-label="Instagram">📷</a>
+            </div>
+          </div>
+          <div class="creator-card">
+            <div class="creator-avatar">🎨</div>
+            <h3 class="creator-name">Jenel</h3>
+            <p class="creator-role">Player & Artist</p>
+            <p class="creator-bio">The Legend</p>
+            <div class="creator-socials">
+              <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+              <a href="#" class="social-link" aria-label="Instagram">📷</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support Section -->
+    <section class="support" id="support">
+      <div class="container">
+        <h2 class="section-title">Support the Network</h2>
+        <div class="support-content">
+          <div class="support-text">
+            <h3 class="support-subtitle">Join Our Community</h3>
+            <p>
+              Help us continue creating epic stories and become part of our
+              growing community! Your support makes it possible for us to
+              produce high-quality content and brings you closer to the action.
+            </p>
+          </div>
+          <div class="support-options">
+            <div class="support-card">
+              <div class="support-icon">💖</div>
+              <h4 class="support-card-title">Listen on Spotify</h4>
+              <p class="support-card-description">
+                Enjoy our adventures on the go! Listen to our latest episodes
+                and bring yourself in the world of Somebody's Heroes.
+              </p>
+              <a
+                href="https://www.spotify.com"
+                class="btn btn-primary"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Support on Spotify</a
+              >
+            </div>
+            <div class="support-card">
+              <div class="support-icon">💬</div>
+              <h4 class="support-card-title">Join Our Discord</h4>
+              <p class="support-card-description">
+                Connect with other fans, discuss episodes, share fan art, and
+                chat with the creators directly!
+              </p>
+              <a
+                href="https://discord.com"
+                class="btn btn-secondary"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Join Discord</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <h3 class="footer-title">Somebody's Heroes</h3>
+            <p class="footer-tagline">Here, everyone is Somebody’s Hero</p>
+          </div>
+          <div class="footer-links">
+            <div class="footer-column">
+              <h4 class="footer-heading">Content</h4>
+              <ul class="footer-list">
+                <li><a href="#shows">Shows</a></li>
+                <li><a href="#episodes">Episodes</a></li>
+                <li><a href="#lore">Lore Hub</a></li>
+              </ul>
+            </div>
+            <div class="footer-column">
+              <h4 class="footer-heading">Community</h4>
+              <ul class="footer-list">
+                <li><a href="#creators">Creators</a></li>
+                <li><a href="#support">Support</a></li>
+                <li><a href="#">Discord</a></li>
+              </ul>
+            </div>
+            <div class="footer-column">
+              <h4 class="footer-heading">Legal</h4>
+              <ul class="footer-list">
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Service</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Somebody's Heroes Network. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
